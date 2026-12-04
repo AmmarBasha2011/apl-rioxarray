@@ -1,0 +1,20 @@
+{
+  "name": "rioxarray",
+  "package": "rioxarray",
+  "version": "1.0.0",
+  "title": "مكتبة rioxarray — مكتبة rioxarray للغة APL للغة APL",
+  "description": "مكتبة rioxarray للغة APL. كلمات عربية للغة APL تلف حزمة rioxarray.",
+  "entry": "rioxarray_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rioxarray"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rioxarray"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rioxarray"
+}
