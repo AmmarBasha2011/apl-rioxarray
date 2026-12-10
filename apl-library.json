@@ -3,7 +3,7 @@
  "package": "rioxarray",
  "version": "1.0.0",
  "title": "مكتبة rioxarray للغة APL",
- "description": "مكتبة rioxarray للغة APL. كلمات عربية للغة APL تلف حزمة rioxarray.",
+ "description": "تحليل البيانات الجغرافية كجداول متعدّدة الأبعاد بأسماء عربية: الإسقاطات والدمج.",
  "entry": "rioxarray_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
